@@ -4,20 +4,22 @@ Projet HDDL (INSA Toulouse, 5A, 2026–2027) : une courte démarche de recherche
 
 > **Question ouverte :** *How much context does a Transformer use?*
 >
-> **Sous-question retenue :** _à définir_
+> ** un model (gpt2), que du texte
+> **Sous-question retenue :** 
 >
-
+> 
 
 ## Équipe
 
-Deleris Romain : 
-Tirard Thomas : 
-Taffet Valentino :
+Deleris Romain : Impact de la taille du model sur la réponse et contexte conservé
+Tirard Thomas : détail du contexte et variation de l'ordre 
+Taffet Valentino : Taille du contexte utilisée (brouiller tokens lointain)
 
 ## Structure du dépôt
 
 ```
 .
+├── docs/                      # Articles de référence (PDF) + index docs/README.md
 ├── notebook_principal.ipynb   # Version finale : le travail validé y est rassemblé
 ├── notebook_romain.ipynb      # Brouillon de Romain
 ├── notebook_tirard.ipynb      # Brouillon de Thomas
@@ -55,14 +57,10 @@ uv run pytest      # tests
 uv run ruff check . # lint
 ```
 
-## Revue de littérature (pistes)
+## Revue de littérature
 
-- Khandelwal et al., 2018, *Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context* (LSTM ; protocole de perturbation du contexte).
-- Sun et al., 2021, *Do Long-Range Language Models Actually Use Long-Range Context?*
-- Press et al., 2021, *Shortformer: Better Language Modeling using Shorter Inputs*.
-- Press et al., 2022, *Train Short, Test Long: Attention with Linear Biases (ALiBi)*.
-- Liu et al., 2023, *Lost in the Middle: How Language Models Use Long Contexts*.
-- Olsson et al., 2022, *In-context Learning and Induction Heads*.
-- Hsieh et al., 2024, *RULER: What's the Real Context Size of Your Long-Context Language Models?*
+Les PDF sont dans [docs/](docs/), voir [docs/README.md](docs/README.md).
 
-
+- Vaswani et al., 2017, *Attention Is All You Need* : architecture Transformer et attention.
+- Radford et al., 2019, *Language Models are Unsupervised Multitask Learners* : GPT-2, le modèle étudié.
+- Khandelwal et al., 2018, *Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context* : contexte disponible vs utilisé, protocole de perturbation.
