@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environnement (uv)
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Données et modèles (trop lourds pour Git)
+data/*
+!data/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+checkpoints/
+wandb/
+runs/
+lightning_logs/
+.cache/
+
+# Résultats bruts (les figures finales et CSV agrégés sont versionnés)
+results/raw/*
+!results/raw/.gitkeep
+
+# PDF d'articles (droits d'auteur) — on garde seulement les références
+docs/papers/*.pdf
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+*.toc
+*.nav
+*.snm
