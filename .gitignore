@@ -16,8 +16,7 @@ dist/
 .ipynb_checkpoints/
 
 # Données et modèles (trop lourds pour Git)
-data/*
-!data/.gitkeep
+data/
 *.pt
 *.pth
 *.ckpt
@@ -28,13 +27,6 @@ wandb/
 runs/
 lightning_logs/
 .cache/
-
-# Résultats bruts (les figures finales et CSV agrégés sont versionnés)
-results/raw/*
-!results/raw/.gitkeep
-
-# PDF d'articles (droits d'auteur) — on garde seulement les références
-docs/papers/*.pdf
 
 # OS / IDE
 .DS_Store

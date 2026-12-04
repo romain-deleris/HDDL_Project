@@ -6,33 +6,28 @@ Projet HDDL (INSA Toulouse, 5A, 2026–2027) : une courte démarche de recherche
 >
 > **Sous-question retenue :** _à définir_
 >
-> **Hypothèse falsifiable :** _à définir_
+
 
 ## Équipe
 
-Deleris Romain
-Tirard Thomas
-Taffet Valentino
+Deleris Romain : 
+Tirard Thomas : 
+Taffet Valentino :
 
 ## Structure du dépôt
 
 ```
 .
-├── configs/              # Configurations YAML des expériences (une par run)
-├── data/                 # Données locales (ignorées par Git)
-├── docs/
-│   └── papers/           # Notes de lecture (PDF ignorés par Git)
-├── notebooks/            # Exploration et figures
-├── results/
-│   ├── figures/          # Figures finales (versionnées)
-│   └── raw/              # Sorties brutes des runs (ignorées par Git)
-├── scripts/              # Points d'entrée des expériences
-├── src/context_usage/    # Code réutilisable (paquet Python)
-├── tests/                # Tests unitaires
-├── pyproject.toml        # Dépendances (gérées par uv)
-├── uv.lock               # Versions figées pour la reproductibilité
-└── Executive_Summary.pdf # Synthèse de 2 pages (à rendre avant le 22-01-2027)
+├── notebook_principal.ipynb   # Version finale : le travail validé y est rassemblé
+├── notebook_romain.ipynb      # Brouillon de Romain
+├── notebook_tirard.ipynb      # Brouillon de Thomas
+├── notebook_valentino.ipynb   # Brouillon de Valentino
+├── pyproject.toml             # Dépendances (gérées par uv)
+├── uv.lock                    # Versions figées pour la reproductibilité
+└── Executive_Summary.pdf      # Synthèse de 2 pages (à rendre avant le 22-01-2027)
 ```
+
+**Organisation :** chacun ne modifie que son propre notebook, ce qui évite les conflits Git. Ce qui est validé est ensuite recopié dans `notebook_principal.ipynb`, de préférence par une seule personne à la fois.
 
 ## Installation
 
