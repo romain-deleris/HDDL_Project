@@ -1,7 +1,7 @@
 # Articles de référence
 
-| Fichier | Référence | Utilisé pour |
-|---|---|---|
-| [2017_Vaswani_Attention_Is_All_You_Need.pdf](2017_Vaswani_Attention_Is_All_You_Need.pdf) | Vaswani et al., 2017, *Attention Is All You Need*, NeurIPS. [arXiv:1706.03762](https://arxiv.org/abs/1706.03762) | Architecture Transformer, attention |
-| [2019_Radford_GPT2_Language_Models_are_Unsupervised_Multitask_Learners.pdf](2019_Radford_GPT2_Language_Models_are_Unsupervised_Multitask_Learners.pdf) | Radford et al., 2019, *Language Models are Unsupervised Multitask Learners* (GPT-2), OpenAI | Modèle decoder-only étudié |
-| [2018_Khandelwal_Sharp_Nearby_Fuzzy_Far_Away.pdf](2018_Khandelwal_Sharp_Nearby_Fuzzy_Far_Away.pdf) | Khandelwal et al., 2018, *Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context*, ACL. [arXiv:1805.04623](https://arxiv.org/abs/1805.04623) | Contexte disponible vs utilisé, protocole de perturbation |
+| Fichier | Référence | Ce qu'il montre | Lien avec notre projet |
+|---|---|---|---|
+| [2023_Liu_Lost_in_the_Middle.pdf](2023_Liu_Lost_in_the_Middle.pdf) | Liu et al., 2023, *Lost in the Middle: How Language Models Use Long Contexts*, TACL. [arXiv:2307.03172](https://arxiv.org/abs/2307.03172) | Les modèles retrouvent bien une information placée au début ou à la fin du contexte, mais mal au milieu (courbe en U) | Contexte disponible ≠ contexte utilisé ; la position de l'information compte |
+| [2022_Olsson_In-context_Learning_and_Induction_Heads.pdf](2022_Olsson_In-context_Learning_and_Induction_Heads.pdf) | Olsson et al., 2022, *In-context Learning and Induction Heads*, Transformer Circuits (Anthropic). [arXiv:2209.11895](https://arxiv.org/abs/2209.11895) | L'usage du contexte se mesure par la baisse de la perte selon la position du token ; il repose sur des têtes d'attention qui copient (*induction heads*) | Même type de mesure que la nôtre (perte selon le contexte) ; explication par un mécanisme de copie |
+| [2021_Sun_Do_Long-Range_LMs_Actually_Use_Long-Range_Context.pdf](2021_Sun_Do_Long-Range_LMs_Actually_Use_Long-Range_Context.pdf) | Sun et al., 2021, *Do Long-Range Language Models Actually Use Long-Range Context?*, EMNLP. [arXiv:2109.09115](https://arxiv.org/abs/2109.09115) | Perturber le contexte au-delà de 2000 tokens change très peu la perte ; le contexte lointain sert surtout à copier des tokens déjà vus | Notre question exacte, sur des Transformers, avec un protocole de perturbation du contexte lointain |
