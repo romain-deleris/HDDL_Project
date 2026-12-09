@@ -1,0 +1,11 @@
+dataset: Children's Book test (CBT):
+-chaque question donne 20 phrases d'un livre pour enfants (le contexte), puis une 21ᵉ phrase avec un mot masqué. Il faut choisir ce mot parmi 10 candidats
+-: c'est un benchmark du papier GPT-2, qui donne pour GPT-2 small NE 83,4 % et CN 87,65 %
+
+Résultats: ce qui est important c'est l'ordre dans les phrases
+mais pas l'odre des phrases.
+
+9/12: regarder comment gpt 2 traite le contexte
+comment il découpe le contexte quand il est long
+parler de l'architecture de claude/chat gpt et ce qu'il y a en plus du transformers
+

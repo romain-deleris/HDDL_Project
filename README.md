@@ -5,13 +5,14 @@ Projet HDDL (INSA Toulouse, 5A, 2026–2027) : une courte démarche de recherche
 > **Question ouverte :** *How much context does a Transformer use?*
 >
 > ** un model (gpt2), que du texte
+regarder dataset de type QCM pour tester les LLM
 > **Sous-question retenue :** 
 >
 > 
 
 ## Équipe
 
-Deleris Romain : Impact de la taille du model sur la réponse et contexte conservé
+Deleris Romain : optimisation cout calcul, efficacité, définition de ce qu'est le contexte
 Tirard Thomas : détail du contexte et variation de l'ordre 
 Taffet Valentino : Taille du contexte utilisée (brouiller tokens lointain)
 
@@ -61,6 +62,6 @@ uv run ruff check . # lint
 
 Les PDF sont dans [docs/](docs/), voir [docs/README.md](docs/README.md).
 
-- Vaswani et al., 2017, *Attention Is All You Need* : architecture Transformer et attention.
-- Radford et al., 2019, *Language Models are Unsupervised Multitask Learners* : GPT-2, le modèle étudié.
-- Khandelwal et al., 2018, *Sharp Nearby, Fuzzy Far Away: How Neural Language Models Use Context* : contexte disponible vs utilisé, protocole de perturbation.
+- Liu et al., 2023, *Lost in the Middle: How Language Models Use Long Contexts* : l'information placée au milieu d'un long contexte est mal utilisée.
+- Olsson et al., 2022, *In-context Learning and Induction Heads* : mesure de l'usage du contexte par la perte, et mécanisme de copie (têtes d'induction).
+- Sun et al., 2021, *Do Long-Range Language Models Actually Use Long-Range Context?* : perturber le contexte lointain change peu la perte des Transformers.
