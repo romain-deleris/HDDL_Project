@@ -4,3 +4,8 @@ dataset: Children's Book test (CBT):
 
 Résultats: ce qui est important c'est l'ordre dans les phrases
 mais pas l'odre des phrases.
+
+9/12: regarder comment gpt 2 traite le contexte
+comment il découpe le contexte quand il est long
+parler de l'architecture de claude/chat gpt et ce qu'il y a en plus du transformers
+

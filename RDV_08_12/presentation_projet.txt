@@ -1,0 +1,32 @@
+PROJET HDDL: How much context does a Transformer use?
+
+Contexte et objectif
+
+Un Transformer comme GPT-2 reçoit une fenêtre de texte (le "contexte") avant de
+prédire un mot. La question est de savoir quelle part de ce contexte il exploite
+réellement : tout, seulement les derniers mots, ou certaines informations clés ?
+On travaille avec un modèle GPT2 pour commencer uniquement sur du texte, et sur un
+benchmark de type QCM par exemple le Children's Book Test (CBT). Chaque question donne
+20 phrases d'un livre (le contexte), puis une 21e phrase avec un mot masqué à
+choisir parmi 10 candidats. On mesure la précision du modèle, et on la compare
+quand on modifie le contexte.
+
+Question creusée
+
+Quelles parties du contexte GPT-2 utilise-t-il vraiment, et à quel point est-il
+sensible à leur ordre, leur position et leur distance par rapport au mot à
+prédire ?
+
+Répartition du travail
+
+- Romain Deleris : définir précisément ce qu'est le "contexte" pour le modèle
+  (fenêtre de tokens, phrases, informations utiles à la réponse) et poser le
+  cadre de mesure commun (tâche, métrique, protocole).
+- Thomas Tirard : analyser le contenu du contexte et faire varier son ordre
+  (mélanger les phrases entre elles, mélanger les mots à l'intérieur des
+  phrases) pour voir ce qui compte.
+- Valentino Taffet : mesurer la taille de contexte réellement utilisée, en
+  brouillant ou supprimant les tokens lointains et en observant à partir de
+  quelle distance la performance ne bouge plus.
+
+
