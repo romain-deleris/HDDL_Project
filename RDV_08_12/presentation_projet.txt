@@ -17,16 +17,8 @@ Quelles parties du contexte GPT-2 utilise-t-il vraiment, et à quel point est-il
 sensible à leur ordre, leur position et leur distance par rapport au mot à
 prédire ?
 
-Répartition du travail
-
-- Romain Deleris : définir précisément ce qu'est le "contexte" pour le modèle
-  (fenêtre de tokens, phrases, informations utiles à la réponse) et poser le
-  cadre de mesure commun (tâche, métrique, protocole).
-- Thomas Tirard : analyser le contenu du contexte et faire varier son ordre
-  (mélanger les phrases entre elles, mélanger les mots à l'intérieur des
-  phrases) pour voir ce qui compte.
-- Valentino Taffet : mesurer la taille de contexte réellement utilisée, en
-  brouillant ou supprimant les tokens lointains et en observant à partir de
-  quelle distance la performance ne bouge plus.
-
+Experiences à conduire:
+- architecture du model GPT2, prq telle partie du contexte est plus utilisée?
+- articles biblios sur comment ils étudient le contexte
+- 
 
