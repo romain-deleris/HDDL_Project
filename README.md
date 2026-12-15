@@ -65,3 +65,4 @@ Les PDF sont dans [docs/](docs/), voir [docs/README.md](docs/README.md).
 - Liu et al., 2023, *Lost in the Middle: How Language Models Use Long Contexts* : l'information placée au milieu d'un long contexte est mal utilisée.
 - Olsson et al., 2022, *In-context Learning and Induction Heads* : mesure de l'usage du contexte par la perte, et mécanisme de copie (têtes d'induction).
 - Sun et al., 2021, *Do Long-Range Language Models Actually Use Long-Range Context?* : perturber le contexte lointain change peu la perte des Transformers.
+- Vig & Belinkov, 2019, *Analyzing the Structure of Attention in a Transformer Language Model* : sur GPT-2 small, analyse de la répartition de l'attention (premier token, distance, entropie, types de mots) selon la couche.

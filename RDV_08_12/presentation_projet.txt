@@ -13,12 +13,9 @@ quand on modifie le contexte.
 
 Question creusée
 
-Quelles parties du contexte GPT-2 utilise-t-il vraiment, et à quel point est-il
-sensible à leur ordre, leur position et leur distance par rapport au mot à
-prédire ?
+GPT2 dispose de 1024 tokens de contexte: combien en utilise t'il réellement et à quoi lui sert le contexte lointain?
 
 Experiences à conduire:
-- architecture du model GPT2, prq telle partie du contexte est plus utilisée?
-- articles biblios sur comment ils étudient le contexte
-- 
-
+- une partie sur les métriques sur les llm
+- A quel point les derniers tokens (tokens les plus proches ) sont plus importants que les tokens lointains ?
+- Sous quelle forme GPT2 exploite-t-il le contexte lointain ?
